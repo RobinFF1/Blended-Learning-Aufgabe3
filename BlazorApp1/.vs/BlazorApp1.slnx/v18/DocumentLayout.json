@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\temp\\Blended-Learning-Aufgabe3\\BlazorApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D683D2B-494B-4BF6-92E1-4EFDC1380233}|BlazorApp1\\BlazorApp1.csproj|c:\\temp\\blended-learning-aufgabe3\\blazorapp1\\blazorapp1\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D683D2B-494B-4BF6-92E1-4EFDC1380233}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D683D2B-494B-4BF6-92E1-4EFDC1380233}|BlazorApp1\\BlazorApp1.csproj|c:\\temp\\blended-learning-aufgabe3\\blazorapp1\\blazorapp1\\components\\pages\\robinfaust.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D683D2B-494B-4BF6-92E1-4EFDC1380233}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\components\\pages\\robinfaust.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\temp\\Blended-Learning-Aufgabe3\\BlazorApp1\\BlazorApp1\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\temp\\Blended-Learning-Aufgabe3\\BlazorApp1\\BlazorApp1\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorApp1\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBIAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T19:28:00.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RobinFaust.razor",
+              "DocumentMoniker": "C:\\temp\\Blended-Learning-Aufgabe3\\BlazorApp1\\BlazorApp1\\Components\\Pages\\RobinFaust.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Components\\Pages\\RobinFaust.razor",
+              "ToolTip": "C:\\temp\\Blended-Learning-Aufgabe3\\BlazorApp1\\BlazorApp1\\Components\\Pages\\RobinFaust.razor",
+              "RelativeToolTip": "BlazorApp1\\Components\\Pages\\RobinFaust.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T19:27:54.082Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
